@@ -1,4 +1,4 @@
-# CrossFit MINS Workout - 2026-11-27
+# CrossFit MINS Workout - 2026-11-29
 
 ## CrossFit MINS Workout
 
@@ -8,100 +8,94 @@
 ### Expert Explanation
 ## Workout Overview
 
-Hey everyone! Today’s WOD is all about quality over quantity, focusing on building endurance and strength through a series of movements that will challenge your cardiovascular system and muscular endurance. We’ll be doing 6 rounds of rowing or skiing, box step-ups, kettlebell sumo deadlift high pulls, and ring rows. The goal here is to maintain good form throughout each round, ensuring that we’re not just rushing through the reps but really engaging with each movement. Let’s break it down!
-
----
+Hey everyone! Today’s WOD is all about quality and consistency. We’re going to tackle 6 rounds of a mix of cardio, strength, and bodyweight movements. The goal here is to maintain good form throughout each round while focusing on your breathing and pacing. This workout is designed to build endurance, strength, and coordination, so let’s break it down step by step!
 
 ## Workout Components
 
 ### 1. Row/Ski Erg (3:00)
 
 - **Technique Steps:**
-    - **Rowing:** Sit on the rower with your feet strapped in. Start with your knees bent and your arms extended. Push through your legs, lean back slightly, and pull the handle towards your chest, keeping your elbows close.
-    - **Ski Erg:** Stand with feet shoulder-width apart, grasp the handles. Start with your arms overhead, then pull down while bending your knees slightly, engaging your core as you drive your arms down.
+    - For the Row: Sit on the rower, strap your feet in, and grab the handle with both hands. Start with your knees bent and your back straight. Push through your legs, lean back slightly, and pull the handle towards your chest, keeping your elbows close.
+    - For the Ski Erg: Stand with your feet shoulder-width apart, grab the handles, and start with your arms extended. Use your legs to drive down while pulling the handles down towards your hips, engaging your core.
 
 - **Form Tips:**
-    - Keep your back straight and core engaged during both movements.
-    - For rowing, focus on a smooth, powerful leg drive followed by a strong pull with your arms.
-    - For skiing, maintain a fluid motion, using your legs to assist the pull.
+    - Keep your back straight and avoid rounding your shoulders.
+    - Use your legs to drive the movement, not just your arms.
+    - Maintain a steady rhythm; don’t rush!
 
 - **Scaling/Modifications:**
-    - If you’re new to rowing, focus on maintaining a steady pace rather than maxing out your effort.
+    - If you’re new to rowing, aim for a slower pace to focus on technique.
     - For the Ski Erg, reduce the time to 2:00 if needed.
 
----
-
-### 2. Box Step-Ups (20 reps)
+### 2. Box Step-ups (20 reps)
 
 - **Technique Steps:**
-    - Stand facing the box with your feet hip-width apart. Step up with one foot, pressing through your heel to lift your body onto the box.
-    - Bring your other foot up to meet the first, then step back down one foot at a time.
+    - Stand facing the box with your feet hip-width apart. Step up with one foot, pressing through your heel to lift your body onto the box. Bring the other foot up to meet it, then step back down one foot at a time.
 
 - **Form Tips:**
-    - Keep your chest up and engage your core to maintain balance.
-    - Ensure your entire foot is on the box to avoid slipping.
+    - Keep your chest up and engage your core throughout the movement.
+    - Make sure your entire foot is on the box before stepping down.
+    - Alternate legs for each rep to ensure balance.
 
 - **Scaling/Modifications:**
     - Use a lower box if you’re not comfortable with the height.
-    - If you have knee issues, consider doing step-ups without weights or perform bodyweight squats instead.
+    - If you have knee issues, consider doing step-ups without weights or perform seated leg lifts instead.
 
----
-
-### 3. Kettlebell Sumo Deadlift High Pulls (15 reps, 24/16 kg)
+### 3. Kettlebell Sumo Deadlift High Pulls (15 reps)
 
 - **Technique Steps:**
-    - Stand with your feet wider than shoulder-width, kettlebell on the ground between your feet. Hinge at your hips and grab the kettlebell with both hands.
-    - Drive through your heels to stand up, pulling the kettlebell up along your body, leading with your elbows until it reaches chest height.
+    - Stand with your feet wider than shoulder-width apart, toes slightly pointed out. Hold the kettlebell with both hands in front of you. Hinge at your hips and lower the kettlebell down between your legs. Drive through your heels, extend your hips, and pull the kettlebell up to your chin, keeping your elbows high.
 
 - **Form Tips:**
-    - Keep your back flat and core tight throughout the lift.
-    - Ensure the kettlebell stays close to your body during the pull.
+    - Keep your back straight and chest up during the hinge.
+    - Use your legs to initiate the movement, not just your arms.
+    - Control the kettlebell on the way down to avoid injury.
 
 - **Scaling/Modifications:**
-    - Use a lighter kettlebell or perform the movement with a dumbbell.
-    - If you’re unfamiliar with the movement, practice the deadlift first without the high pull.
-
----
+    - Use a lighter kettlebell if you’re new to this movement.
+    - If kettlebells aren’t available, you can perform dumbbell high pulls or even bodyweight squats.
 
 ### 4. Ring Rows (10 reps)
 
 - **Technique Steps:**
-    - Set the rings at a height that allows you to hang with your arms fully extended. Lean back, keeping your body straight.
-    - Pull your chest towards the rings, squeezing your shoulder blades together, then lower back down.
+    - Set the rings at a height where you can comfortably reach them while standing. Grab the rings and lean back, keeping your body straight. Pull your chest towards the rings by bending your elbows and squeezing your shoulder blades together.
 
 - **Form Tips:**
     - Keep your body in a straight line from head to heels.
-    - Avoid letting your hips sag or your shoulders round forward.
+    - Avoid using momentum; focus on controlled movements.
+    - Engage your core to maintain stability.
 
 - **Scaling/Modifications:**
     - Adjust the height of the rings to make the movement easier or harder.
-    - If rings are too challenging, substitute with inverted rows using a barbell.
-
----
+    - If rings are too challenging, perform inverted rows on a bar or use a TRX strap.
 
 ## Loading and Rep-Modification Options
 
 - **Sweat:** 
-    - Row/Ski: 2:00
-    - Box Step-Ups: 16 reps (no weight)
+    - Row/Ski Erg: 2:00
+    - Box Step-ups: 16/8 inches
     - Kettlebell: 16/8 kg
     - Ring Rows: 8 reps
 
-- **Train:**
-    - Row/Ski: 3:00
-    - Box Step-Ups: 20 reps (light weight if desired)
+- **Train:** 
+    - Row/Ski Erg: 3:00
+    - Box Step-ups: 20 reps at 20/12 inches
     - Kettlebell: 20/12 kg
     - Ring Rows: 10 reps
 
-- **Compete:**
-    - Row/Ski: 3:00
-    - Box Step-Ups: 20 reps (weighted)
+- **Compete:** 
+    - Row/Ski Erg: 3:00
+    - Box Step-ups: 20 reps at 24/16 inches
     - Kettlebell: 24/16 kg
     - Ring Rows: 10 reps
 
 ### Strategy Advice
 
-As you move through the rounds, focus on maintaining a steady pace rather than sprinting through each segment. Break up the box step-ups and kettlebell high pulls into manageable sets if needed, and remember to breathe! Quality is key, so listen to your body and adjust as necessary. Let’s have fun and crush this workout together!
+- Focus on maintaining a steady pace throughout the workout. It’s better to go slower and keep good form than to rush and risk injury.
+- Break up the movements if needed, especially on the kettlebell high pulls and box step-ups, to maintain quality.
+- Remember to breathe! Use your breath to help you power through each movement.
+
+Alright, team! Let’s get after it and have some fun while we work hard. Keep your form tight, listen to your body, and let’s crush this WOD together! 💪
 
 ---
-*Generated on 2026-11-27T16:16:40.317Z using AI assistance*
+*Generated on 2026-11-29T15:12:53.764Z using AI assistance*
