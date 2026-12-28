@@ -1,4 +1,4 @@
-# CrossFit MINS Workout - 2026-12-27
+# CrossFit MINS Workout - 2026-12-28
 
 ## CrossFit MINS Workout
 
@@ -8,95 +8,93 @@
 ### Expert Explanation
 ## Workout Overview
 
-Hey everyone! Today’s WOD is designed for quality, focusing on building endurance and strength through a series of movements that will challenge your cardiovascular system and muscular endurance. We’ll be completing **6 rounds** of a mix of rowing or skiing, box step-ups, kettlebell sumo deadlift high pulls, and ring rows. The goal here is to maintain good form and a steady pace throughout the workout, ensuring that you’re not just rushing through but really focusing on each movement.
+Hey team! Today’s WOD is all about building endurance and strength while keeping our movements crisp and controlled. We’ll be tackling six rounds of rowing or skiing, followed by some box step-ups, kettlebell sumo deadlift high pulls, and ring rows. The goal here is quality over quantity—focus on your form and technique, and let’s make every rep count!
 
-## Workout Breakdown
+## Workout Components
 
 ### 1. Row/Ski Erg (3:00)
 
 - **Technique Steps:**
-    - For the rower: Sit with your feet strapped in, grab the handle with both hands, and start with your knees bent and back straight.
-    - Push through your legs, lean back slightly, and pull the handle towards your chest, keeping your elbows close.
-    - Reverse the motion: extend your arms, lean forward, and bend your knees to return to the starting position.
-    - For the Ski Erg: Stand tall, grip the handles, and initiate the movement by pulling down with your arms while driving your knees slightly forward.
+    - For the rower: Sit with your feet secured, grab the handle, and start with your knees bent and back straight. Push through your legs, lean back slightly, and pull the handle to your chest.
+    - For the Ski Erg: Stand tall, grip the handles, and initiate the movement by pulling down with your arms while engaging your core and legs.
   
 - **Form Tips:**
-    - Maintain a strong core throughout the movement to protect your back.
-    - Focus on a smooth, controlled motion rather than rushing through.
-  
+    - Keep your back straight and engage your core throughout the movement.
+    - In rowing, focus on a smooth drive with your legs, then lean back and pull with your arms.
+    - In skiing, maintain a steady rhythm and avoid overextending your arms.
+
 - **Scaling/Modifications:**
-    - If you’re new to rowing or skiing, reduce the time to 2:00 or focus on technique rather than intensity.
-  
+    - If you’re new to rowing or skiing, reduce the intensity by going at a slower pace or using a lower resistance setting.
+    - Consider switching to a stationary bike or running if you’re not comfortable with the rower or ski erg.
+
 ### 2. Box Step-Ups (20 reps)
 
 - **Technique Steps:**
-    - Stand facing the box with your feet hip-width apart.
-    - Step up onto the box with one foot, pressing through your heel and bringing your other foot up to meet it.
-    - Step back down with the same foot and repeat.
-  
+    - Stand facing the box with your feet hip-width apart. Step up onto the box with one foot, pressing through your heel to lift your body up.
+    - Bring your other foot up to meet the first on the box, then step back down one foot at a time.
+
 - **Form Tips:**
-    - Keep your chest up and engage your core to maintain balance.
-    - Use your arms for momentum if needed.
-  
+    - Keep your chest up and engage your core as you step up.
+    - Make sure your entire foot is on the box to avoid slipping.
+    - Use a controlled motion; don’t rush through the reps.
+
 - **Scaling/Modifications:**
     - Use a lower box if you’re not comfortable with the height.
-    - You can also perform step-ups without weights to focus on form.
+    - If balance is an issue, hold onto a wall or a sturdy object for support.
 
 ### 3. Kettlebell Sumo Deadlift High Pulls (15 reps)
 
 - **Technique Steps:**
-    - Stand with your feet wider than shoulder-width apart, toes slightly pointed out, with the kettlebell on the ground between your feet.
-    - Hinge at the hips to grab the kettlebell with both hands.
-    - Drive through your heels to stand up, pulling the kettlebell up along your body to your chin, keeping your elbows high.
-    - Lower the kettlebell back down to the ground and repeat.
-  
+    - Stand with your feet wider than shoulder-width apart, toes slightly pointed out. Place the kettlebell between your feet.
+    - Hinge at the hips to grab the kettlebell with both hands. Drive through your heels to stand up, pulling the kettlebell up to your chin while keeping your elbows high.
+
 - **Form Tips:**
-    - Keep your back straight and chest up during the lift.
-    - The kettlebell should stay close to your body throughout the movement.
-  
+    - Keep your back straight and chest up as you lift.
+    - Use your legs to drive the movement; your arms should be guides, not the primary movers.
+    - Ensure the kettlebell stays close to your body throughout the pull.
+
 - **Scaling/Modifications:**
-    - Use a lighter kettlebell or perform the movement with a dumbbell.
-    - If you’re new, you can also practice the movement without any weight.
+    - Use a lighter kettlebell if you’re new to this movement.
+    - If kettlebells aren’t available, you can substitute with dumbbells or perform a sumo deadlift without the high pull.
 
 ### 4. Ring Rows (10 reps)
 
 - **Technique Steps:**
-    - Set the rings at a height that allows you to lean back with your arms extended.
-    - Grab the rings, lean back, and keep your body straight from head to heels.
+    - Set the rings at a height that allows you to lean back with your arms extended. Grab the rings and walk your feet forward until your body is in a straight line.
     - Pull your chest towards the rings by bending your elbows and squeezing your shoulder blades together.
-    - Lower yourself back down with control.
-  
+
 - **Form Tips:**
-    - Keep your body straight; avoid sagging your hips or arching your back.
-    - Focus on pulling with your back rather than just your arms.
-  
+    - Keep your body straight and avoid sagging your hips or arching your back.
+    - Focus on pulling with your back, not just your arms.
+    - Control the descent as you lower yourself back down.
+
 - **Scaling/Modifications:**
+    - If rings are too challenging, you can perform inverted rows on a bar or use a TRX.
     - Adjust the height of the rings to make the movement easier or harder.
-    - If rings are too challenging, you can perform inverted rows on a barbell or use a TRX.
 
 ## Loading and Rep-Modification Options
 
 - **Sweat:** 
-    - Row/Ski: 2:00
-    - Box Step-Ups: 16/8 (no weight)
-    - Kettlebell: 16/8
-    - Ring Rows: 8 reps
+    - Row/Ski: 16/8 calories
+    - Box Step-Ups: Use a lower box or bodyweight
+    - Kettlebell: 12kg/8kg
+    - Ring Rows: Feet on the ground for assistance
 
 - **Train:** 
-    - Row/Ski: 3:00
-    - Box Step-Ups: 20/12 (light weight)
-    - Kettlebell: 20/12
-    - Ring Rows: 10 reps
+    - Row/Ski: 20/12 calories
+    - Box Step-Ups: Standard box height
+    - Kettlebell: 16kg/12kg
+    - Ring Rows: Standard height
 
 - **Compete:** 
-    - Row/Ski: 3:00
-    - Box Step-Ups: 24/16 (moderate weight)
-    - Kettlebell: 24/16
-    - Ring Rows: 10 reps
+    - Row/Ski: 24/16 calories
+    - Box Step-Ups: Standard box height
+    - Kettlebell: 24kg/16kg
+    - Ring Rows: Standard height
 
 ### Strategy Advice
 
-As you move through this workout, focus on maintaining a consistent pace. It’s easy to get caught up in the intensity, but remember that quality is key. Break up the sets if needed, especially on the kettlebell high pulls and ring rows, to maintain good form. Hydrate and listen to your body; if something feels off, don’t hesitate to scale back. Let’s have fun and crush this WOD together!
+As you tackle this WOD, remember that quality is key. Focus on maintaining good form throughout each movement, especially as you get fatigued. It’s better to take a moment to reset than to rush through and risk injury. Break up the reps into manageable sets if needed, especially on the kettlebell high pulls and ring rows. Let’s keep that intensity up while ensuring we’re moving safely and effectively. You’ve got this!
 
 ---
-*Generated on 2026-12-27T12:46:09.020Z using AI assistance*
+*Generated on 2026-12-28T15:45:19.759Z using AI assistance*
